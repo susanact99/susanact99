@@ -63,7 +63,7 @@
 
 ### 📈 Activity Graph (Live)  
 <p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=susanact99&theme=tokyo-night&hide_border=true" />
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=susanact99&theme=tokyo-night&hide_border=true](https://gitshine.com/graph?username=susanact99&theme=tokyo-night&hide_border=true" />
 </p>
 
 ### 🚀 Performance  
