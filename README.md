@@ -79,7 +79,7 @@
 
 ## 🏆 GitHub Achievements  
 <p align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=susanact99&theme=radical&no-frame=true&margin-w=4" />
+  <img src="https://gitshine.com/trophy?username=susanact99&theme=radical&no-frame=true&margin-w=4" />
 </p>
 
 ---
